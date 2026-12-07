@@ -1,0 +1,6 @@
+language js
+
+`require($spec)` as $call where {
+  $spec <: not r".*[.](?:aac|aiff|avif|bmp|caf|db|gif|heic|html|jpeg|jpg|json|m4a|m4v|mov|mp3|mp4|mpeg|mpg|otf|pdf|png|psd|svg|ttf|wav|webm|webp|xml|yaml|yml|zip).",
+  register_diagnostic(span=$call, message="no-require-imports: use an import; require() is only allowed for static assets.", severity="warn")
+}

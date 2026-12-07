@@ -1,0 +1,7 @@
+language js
+
+JsVariableDeclarator(id=$id, initializer=JsInitializerClause(expression=$init)) as $decl where {
+  $id <: JsObjectBindingPattern(),
+  $init <: `process.env`,
+  register_diagnostic(span=$decl, message="expo/no-env-var-destructuring: do not destructure process.env; Expo only inlines process.env.EXPO_PUBLIC_X member reads.", severity="error")
+}

@@ -1,0 +1,14 @@
+language js
+
+file($body) where {
+  $body <: contains `"use dom"`,
+  $body <: contains bubble or {
+    JsExport(export_clause=JsVariableDeclarationClause()),
+    JsExport(export_clause=JsFunctionDeclaration()),
+    JsExport(export_clause=JsClassDeclaration()),
+    JsExport(export_clause=JsExportNamedClause()),
+    JsExport(export_clause=JsExportNamedFromClause())
+  } as $e where {
+    register_diagnostic(span=$e, message="expo/use-dom-exports: a 'use dom' file may only export a single default component (type exports are fine).", severity="error")
+  }
+}

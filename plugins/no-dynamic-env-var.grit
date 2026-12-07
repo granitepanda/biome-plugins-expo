@@ -1,0 +1,5 @@
+language js
+
+`process.env[$key]` where {
+  register_diagnostic(span=$key, message="expo/no-dynamic-env-var: process.env must be accessed with a static name (process.env.EXPO_PUBLIC_X) or Expo cannot inline it.", severity="error")
+}

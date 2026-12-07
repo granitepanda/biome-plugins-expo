@@ -1,0 +1,12 @@
+{
+  "root": true,
+  "plugins": [
+    "../plugins/no-dynamic-env-var.grit",
+    "../plugins/no-env-var-destructuring.grit",
+    "../plugins/use-dom-named.grit",
+    "../plugins/use-dom-async.grit",
+    "../plugins/no-require-non-asset.grit"
+  ],
+  "linter": { "rules": { "preset": "none" } },
+  "formatter": { "enabled": false }
+}

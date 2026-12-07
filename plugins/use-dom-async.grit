@@ -1,0 +1,8 @@
+language js
+
+file($body) where {
+  $body <: contains `"use dom"`,
+  $body <: contains bubble `export default async function $f($args) { $b }` as $e where {
+    register_diagnostic(span=$e, message="expo/use-dom-exports: the default export of a 'use dom' file must not be async.", severity="error")
+  }
+}
