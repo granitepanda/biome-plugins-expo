@@ -32,11 +32,15 @@ Differences from the ESLint rules:
 
 ## Use
 
-Not on npm. Install from GitHub (pin a tag or commit if you want it fixed):
+Not on npm. Either copy the `.grit` files you want from `plugins/` into your
+repo, or install from GitHub. npm 12 refuses git dependencies unless you
+allow them:
 
 ```sh
-npm i -D @biomejs/biome github:granitepanda/biome-plugins-expo
+npm i -D --allow-git=all @biomejs/biome github:granitepanda/biome-plugins-expo#v0.1.0
 ```
+
+If you copy the files, point the paths below at your copies.
 
 ```json
 {
