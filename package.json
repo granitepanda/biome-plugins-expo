@@ -4,8 +4,21 @@
   "description": "GritQL plugins for Biome covering eslint-plugin-expo rules and asset-only require()",
   "license": "MIT",
   "type": "module",
-  "files": ["plugins/"],
-  "scripts": { "test": "node test.mjs" },
-  "peerDependencies": { "@biomejs/biome": ">=2.6.10 <3" },
-  "devDependencies": { "@biomejs/biome": "2.6.10" }
+  "files": [
+    "plugins/"
+  ],
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "peerDependencies": {
+    "@biomejs/biome": ">=2.6.10 <3"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/granitepanda/biome-plugins-expo.git"
+  },
+  "homepage": "https://github.com/granitepanda/biome-plugins-expo"
 }

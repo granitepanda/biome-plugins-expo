@@ -32,8 +32,10 @@ Differences from the ESLint rules:
 
 ## Use
 
+Not on npm. Install from GitHub (pin a tag or commit if you want it fixed):
+
 ```sh
-npm i -D @biomejs/biome biome-plugins-expo
+npm i -D @biomejs/biome github:granitepanda/biome-plugins-expo
 ```
 
 ```json
