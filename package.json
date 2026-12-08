@@ -1,6 +1,6 @@
 {
   "name": "biome-plugins-expo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "GritQL plugins for Biome covering eslint-plugin-expo rules and asset-only require()",
   "license": "MIT",
   "type": "module",
